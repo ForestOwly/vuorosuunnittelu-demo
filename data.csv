@@ -1,0 +1,5 @@
+ID,Date,Time,Location,Reservations,Maximum,Status
+1,1.1.2027,6-14,Sijainti 1,2,2,Täynnä
+2,2.1.2027,8-16,Sijainti 2,1,2,Varaa
+3,3.1.2027,6-14,Sijainti 3,1,4,Varaa
+4,4.1.2027,8-16,Sijainti 1,0,2,Varaa
