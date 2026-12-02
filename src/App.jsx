@@ -8,8 +8,13 @@ function App() {
   //Load CSV file
   useEffect(() => {
     //console.log("useEffect started!")
-    fetch("/data.csv")
-    .then(response => response.text())
+    fetch(`${import.meta.env.BASE_URL}data.csv`)
+    .then(response => {
+      if (!response.ok) {
+        throw new Error(`HTTP error: ${response.status}`);
+      }
+      return response.text();
+    })
     .then(data => {
       //Seperate data by rows
       const rows = data.trim().split(/\r?\n/)
